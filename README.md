@@ -1,4 +1,4 @@
-# Frostyy Optimizer — Windows Optimization & Tweaking Script
+# Frostyy Optimizator — Windows Optimization & Tweaking Script
 
 ![Version](https://img.shields.io/badge/version-v1.2%20BETA-orange?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%20Windows%2011-0078D6?style=flat-square)
