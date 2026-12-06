@@ -1,4 +1,4 @@
-<img width="1845" height="1072" alt="Знімок екрана 2026-12-06 211638" src="https://github.com/user-attachments/assets/3533e20c-db35-4629-87d9-fe71ebcad0a3" />
+<img width="1208" height="1076" alt="Знімок екрана 2026-12-06 211758" src="https://github.com/user-attachments/assets/3bad1e55-c7df-4243-a477-702f4d347755" />
 # Frostyy Optimizer — Windows Optimization & Tweaking Script
 
 ![Version](https://img.shields.io/badge/version-v1.2%20BETA-orange?style=flat-square)
