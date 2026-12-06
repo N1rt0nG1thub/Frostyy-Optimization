@@ -1,4 +1,3 @@
-<img width="1208" height="1076" alt="Знімок екрана 2026-12-06 211758" src="https://github.com/user-attachments/assets/3bad1e55-c7df-4243-a477-702f4d347755" />
 # Frostyy Optimizer — Windows Optimization & Tweaking Script
 
 ![Version](https://img.shields.io/badge/version-v1.2%20BETA-orange?style=flat-square)
@@ -26,5 +25,4 @@ Frostyy Optimizer is an interactive `.bat` utility for cleaning, tuning, diagnos
 
 ## Screenshots
 
-<!-- Add your screenshots here, e.g.: -->
-<!-- ![Main Menu](screenshots/menu.png) -->
+<<img width="1208" height="1076" alt="Знімок екрана 2026-12-06 211758" src="https://github.com/user-attachments/assets/3bad1e55-c7df-4243-a477-702f4d347755" />!-- 
