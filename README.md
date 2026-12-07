@@ -25,5 +25,6 @@ Frostyy Optimizer is an interactive `.bat` utility for cleaning, tuning, diagnos
 
 ## Screenshots
 
-<img width="1245" height="1065" alt="Знімок екрана 2026-12-07 081129" src="https://github.com/user-attachments/assets/3c08e406-8aca-407e-a97c-d0ad3411ff95" />
+<img width="1331" height="1077" alt="Знімок екрана 2026-12-07 132853" src="https://github.com/user-attachments/assets/8a7c16c2-a911-49af-8c21-44bc2a420fd8" />
+
 
