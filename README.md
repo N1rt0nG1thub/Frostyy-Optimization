@@ -1,6 +1,6 @@
 # Frostyy Optimization — Windows Optimization & Tweaking Script
 
-![Version](https://img.shields.io/badge/version-v1.2%20BETA-orange?style=flat-square)
+![Version](https://img.shields.io/badge/version-v1.4%20BETA-orange?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%20Windows%2011-0078D6?style=flat-square)
 ![Shell](https://img.shields.io/badge/shell-Batch%20%2B%20PowerShell-2B3137?style=flat-square)
 ![Winget](https://img.shields.io/badge/package%20manager-winget-512BD4?style=flat-square)
