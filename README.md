@@ -5,7 +5,7 @@
 ![Shell](https://img.shields.io/badge/shell-Batch%20%2B%20PowerShell-2B3137?style=flat-square)
 ![Winget](https://img.shields.io/badge/package%20manager-winget-512BD4?style=flat-square)
 
-> **v1.4 BETA:** This build is an early beta release. Some actions (such as modifying Windows Defender when Tamper Protection is active, cleaning protected system caches, or auto-fetching external installers) depend on your Windows build, permissions, and service state. Always create a restore point (`[R]`) before changing system services, updates, or security settings.
+> **v2.0  RELEASE:** 
 
 ---
 
